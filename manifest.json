@@ -1,0 +1,16 @@
+{
+  "short_name": "1kick",
+  "name": "1kick - اشتراكات الملاعب",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5323/5323814.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/index.html",
+  "background_color": "#0b0f17",
+  "theme_color": "#22c55e",
+  "display": "standalone",
+  "orientation": "portrait"
+}
